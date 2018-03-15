@@ -1,7 +1,7 @@
 **Materials**
 
 * Arduino Uno, $20
-* TL082 (pack of 10), $
+* TL082 (pack of 10), $8
 * Resistors (from kit), $12
 * Capacitors (from kit), $20
 * 100k Potentiometers (pack of 5), $6
